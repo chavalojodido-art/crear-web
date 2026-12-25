@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CREAR — Estudio de Arte, Diseño y Sublimación | Nicaragua</title>
+  <meta name="description" content="CREAR: Estudio de Arte, Diseño y Sublimación en Nicaragua. Toppers personalizados para pasteles, bordados en cualquier prenda, sublimación de camisetas, termos y retrateras luminosas." />
+  <meta property="og:title" content="CREAR — Estudio de Arte, Diseño y Sublimación" />
+  <meta property="og:description" content="Tú lo imaginas… nosotros lo creamos. Toppers para pasteles, bordados, sublimación, termos y retrateras luminosas en Nicaragua." />
+  <meta property="og:image" content="media/studio_toppers.webp" />
+  <meta name="theme-color" content="#faf3e4" />
+  <link rel="icon" type="image/jpeg" href="media/crear-logo.jpg" />
+
+  <!-- Kolibrie Typography: Archivo (variable), Playfair (variable), Yellowtail, Titan One -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Playfair:opsz,wdth,wght@5..1200,87.5..112.5,300..900&family=Titan+One&family=Yellowtail&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom desktop cursor label ("Ver detalle →") -->
+  <div class="cursor-pill" id="cursorPill" aria-hidden="true">Ver detalle →</div>
+
+  <!-- Navigation -->
+  <header class="site-nav" id="siteNav">
+    <a href="#inicio" class="nav-brand" aria-label="CREAR Inicio">
+      <img src="media/crear-logo.webp" alt="Logo CREAR" class="nav-logo" width="44" height="44" />
+      <span class="nav-wordmark">Crear</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#servicios">Especialidades</a>
+      <a href="#reels">Reels</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#proceso">Proceso</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a
+        href="https://wa.me/50581018204?text=Hola%20CREAR%2C%20me%20gustar%C3%ADa%20cotizar%20un%20trabajo%20personalizado."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-pill btn-pill--primary nav-cta"
+      >
+        <span>Cotizar</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Screen Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__inner">
+      <p class="mobile-drawer__eyebrow">Estudio de Arte, Diseño y Sublimación</p>
+      <nav class="mobile-drawer__nav">
+        <a href="#inicio" class="drawer-link">Inicio</a>
+        <a href="#servicios" class="drawer-link">Especialidades</a>
+        <a href="#reels" class="drawer-link">Reels del Taller</a>
+        <a href="#portafolio" class="drawer-link">Portafolio</a>
+        <a href="#proceso" class="drawer-link">Cómo Pedir</a>
+        <a href="#contacto" class="drawer-link">Contacto</a>
+      </nav>
+      <div class="mobile-drawer__cta">
+        <a
+          href="https://wa.me/50581018204?text=Hola%20CREAR%2C%20quiero%20cotizar%20un%20dise%C3%B1o%20personalizado."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-pill btn-pill--tomato btn-pill--full"
+        >
+          Escribir por WhatsApp (+505 8101 8204)
+        </a>
+        <div class="mobile-drawer__socials">
+          <a href="https://www.facebook.com/desingcrear" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <span>·</span>
+          <a href="https://www.tiktok.com/@crear402" target="_blank" rel="noopener noreferrer">TikTok @crear402</a>
+          <span>·</span>
+          <a href="https://m.me/desingcrear" target="_blank" rel="noopener noreferrer">Messenger</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- =====================================================
+         SECTION 1: KOLIBRIE HERO (Looping video + cursor card)
+         ===================================================== -->
+    <section class="hero" id="inicio" data-cursor-cards>
+      <div class="hero-bg">
+        <video
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="media/hero_poster.jpg"
+        >
+          <source src="media/hero_loop.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <!-- Desktop cursor-following photo card (Kolibrie signature) -->
+      <div class="hero-cursor-card" id="heroCursorCard" aria-hidden="true">
+        <img src="media/studio_toppers.webp" alt="" id="heroCursorImg" />
+        <span class="hero-cursor-tag" id="heroCursorTag">Toppers 3D</span>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-top-meta">
+          <span class="hero-pill">
+            <span class="hero-pill__dot"></span>
+            Estudio Creativo · Waslala, Nicaragua
+          </span>
+        </div>
+
+        <!-- Mobile static tilted card preview (Kolibrie mobile signature) -->
+        <div class="hero-mobile-card" aria-hidden="true">
+          <img src="media/studio_toppers.webp" alt="Toppers personalizados para pasteles CREAR" />
+          <span class="hero-mobile-card__sticker">Toppers &amp; Más</span>
+        </div>
+
+        <h1 class="hero-title" data-reveal>
+          <span class="line">DETALLES <em class="serif-alt">que</em></span>
+          <span class="line">CUENTAN <em class="serif-alt">historias</em></span>
+        </h1>
+
+        <p class="hero-sub" data-reveal>
+          Toppers personalizados para pasteles, bordados en cualquier prenda, sublimación de camisetas, termos y retrateras luminosas hechos con amor y precisión.
+        </p>
+
+        <div class="hero-actions" data-reveal>
+          <a href="#reels" class="link-draw" data-draw-line>
+            <span>Ver nuestros reels</span>
+            <svg class="link-draw__svg" viewBox="0 0 220 14" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M3 10.5C56 3.5 164 2.5 217 9.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+          </a>
+          <a
+            href="https://wa.me/50581018204?text=Hola%20CREAR%2C%20me%20gustar%C3%ADa%20cotizar%20un%20pedido%20personalizado."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-pill btn-pill--butter"
+          >
+            Cotizar tu idea
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Direction-flipping marquee ribbon -->
+      <div class="marquee" aria-label="Servicios de CREAR">
+        <div class="marquee__track" id="marqueeTrack">
+          <div class="marquee__group">
+            <span>TOPPERS PARA PASTELES</span><i class="dot"></i>
+            <span>BORDADO EN CUALQUIER PRENDA</span><i class="dot"></i>
+            <span>SUBLIMACIÓN DE CAMISETAS</span><i class="dot"></i>
+            <span>TERMOS PERSONALIZADOS</span><i class="dot"></i>
+            <span>RETRATERAS LUMINOSAS</span><i class="dot"></i>
+            <span>TAZAS, COVERS Y LLAVEROS</span><i class="dot"></i>
+          </div>
+          <div class="marquee__group" aria-hidden="true">
+            <span>TOPPERS PARA PASTELES</span><i class="dot"></i>
+            <span>BORDADO EN CUALQUIER PRENDA</span><i class="dot"></i>
+            <span>SUBLIMACIÓN DE CAMISETAS</span><i class="dot"></i>
+            <span>TERMOS PERSONALIZADOS</span><i class="dot"></i>
+            <span>RETRATERAS LUMINOSAS</span><i class="dot"></i>
+            <span>TAZAS, COVERS Y LLAVEROS</span><i class="dot"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 2: KOLIBRIE PINNED 3D STACK ("ESPECIALIDADES")
+         ===================================================== -->
+    <section class="work-section" id="servicios">
+      <div class="work-grid">
+        <div class="work-copy">
+          <p class="eyebrow">Nuestras especialidades</p>
+          <h2 class="section-title">
+            HECHO <em class="serif-alt">con</em><br />
+            ARTE <em class="serif-alt">y</em> DETALLE
+          </h2>
+          <p class="body-copy">
+            Cada pieza nace desde tu idea. No somos una tienda genérica: somos un estudio creativo donde diseñamos, bordamos, sublimamos y armamos recuerdos únicos para celebraciones, familias y marcas.
+          </p>
+
+          <div class="work-progress" aria-hidden="true">
+            <span class="work-counter" id="workCounter">01 / 05</span>
+            <div class="work-bar"><div class="work-bar__fill" id="workBarFill"></div></div>
+          </div>
+
+          <div class="work-badge-row">
+            <div class="spin-badge" id="spinBadge" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="92" height="92">
+                <defs>
+                  <path id="circlePath" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
+                </defs>
+                <text fill="currentColor" font-family="Archivo, sans-serif" font-weight="800" font-size="10.2" letter-spacing="2.4">
+                  <textPath href="#circlePath">100% PERSONALIZADO • CREAR ESTUDIO • </textPath>
+                </text>
+              </svg>
+              <span class="spin-badge__center">★</span>
+            </div>
+            <p class="work-note">
+              Desliza para recorrer nuestras 5 líneas principales o toca cualquier tarjeta para verla en grande.
+            </p>
+          </div>
+        </div>
+
+        <div class="work-stack-wrap" id="workStackWrap">
+          <div class="work-stack" id="workStack">
+            <!-- Card 1: Toppers (Tomato) -->
+            <article
+              class="work-card work-card--tomato"
+              data-index="0"
+              data-lightbox-src="media/studio_toppers.webp"
+              data-lightbox-title="Toppers Personalizados para Pasteles"
+              data-lightbox-desc="Nuestro producto estrella. Diseños en capas 3D con cartulinas especiales, dorados metalizados y personajes a medida para cumpleaños, bautizos y celebraciones."
+            >
+              <div class="work-card__top">
+                <span class="work-card__num">01 · LO MÁS VENDIDO</span>
+                <span class="work-card__tag">Papelería 3D</span>
+              </div>
+              <div class="work-card__media">
+                <img src="media/studio_toppers.webp" alt="Toppers personalizados para pasteles en capas 3D" loading="eager" />
+              </div>
+              <div class="work-card__foot">
+                <h3>Toppers para Pasteles</h3>
+                <p>Figuras multicapa en cartulina fina y acabados metalizados que hacen brillar cualquier pastel de cumpleaños.</p>
+              </div>
+            </article>
+
+            <!-- Card 2: Bordado (Sky) -->
+            <article
+              class="work-card work-card--sky"
+              data-index="1"
+              data-lightbox-src="media/studio_bordado.webp"
+              data-lightbox-title="Bordado en Cualquier Prenda"
+              data-lightbox-desc="Bordado computarizado de alta densidad para gorras, camisetas polo, suéteres, uniformes escolares o empresariales, toallas y cualquier prenda bordable."
+            >
+              <div class="work-card__top">
+                <span class="work-card__num">02 · ALTA PRECISIÓN</span>
+                <span class="work-card__tag">Bordado Textil</span>
+              </div>
+              <div class="work-card__media">
+                <img src="media/studio_bordado.webp" alt="Bordado profesional en suéteres, gorras y camisas polo" loading="lazy" />
+              </div>
+              <div class="work-card__foot">
+                <h3>Bordado en Cualquier Prenda</h3>
+                <p>Gorras, suéteres, polos, uniformes y prendas especiales con puntada limpia, duradera y colores vibrantes.</p>
+              </div>
+            </article>
+
+            <!-- Card 3: Sublimación y Estampado (Butter) -->
+            <article
+              class="work-card work-card--butter"
+              data-index="2"
+              data-lightbox-src="media/studio_camisetas.webp"
+              data-lightbox-title="Sublimación y Estampado de Camisetas"
+              data-lightbox-desc="Camisetas personalizadas para cumpleaños familiares, graduaciones, equipos y marcas. Colores nítidos que resisten cada lavada."
+            >
+              <div class="work-card__top">
+                <span class="work-card__num">03 · COLOR QUE DURA</span>
+                <span class="work-card__tag">Textil &amp; Eventos</span>
+              </div>
+              <div class="work-card__media">
+                <img src="media/studio_camisetas.webp" alt="Camisetas estampadas y sublimadas personalizadas" loading="lazy" />
+              </div>
+              <div class="work-card__foot">
+                <h3>Sublimación y Estampado</h3>
+                <p>Camisetas familiares, estolas de graduación, suéteres y prendas con tu diseño, nombre o personaje favorito.</p>
+              </div>
+            </article>
+
+            <!-- Card 4: Termos (Pink) -->
+            <article
+              class="work-card work-card--pink"
+              data-index="3"
+              data-lightbox-src="media/studio_termos.webp"
+              data-lightbox-title="Termos y Tazas Personalizadas"
+              data-lightbox-desc="Termos térmicos y tazas personalizadas con tu equipo favorito, fotografías, nombres, frases o el logo de tu empresa."
+            >
+              <div class="work-card__top">
+                <span class="work-card__num">04 · PARA TODOS LOS DÍAS</span>
+                <span class="work-card__tag">Drinkware</span>
+              </div>
+              <div class="work-card__media">
+                <img src="media/studio_termos.webp" alt="Termos personalizados de acero inoxidable" loading="lazy" />
+              </div>
+              <div class="work-card__foot">
+                <h3>Termos y Tazas</h3>
+                <p>Termos térmicos y tazas sublimadas con equipos, fotos, dedicatorias o identidad visual para regalar.</p>
+              </div>
+            </article>
+
+            <!-- Card 5: Retrateras Luminosas (Sage) -->
+            <article
+              class="work-card work-card--sage"
+              data-index="4"
+              data-lightbox-src="media/studio_retratera.webp"
+              data-lightbox-title="Retrateras Luminosas y Regalos"
+              data-lightbox-desc="Retrateras de acrílico con base de madera LED (luz cálida y blanca), placas de vidrio, cuadros imantados, llaveros y covers personalizados."
+            >
+              <div class="work-card__top">
+                <span class="work-card__num">05 · RECUERDOS CON LUZ</span>
+                <span class="work-card__tag">Acrílico LED</span>
+              </div>
+              <div class="work-card__media">
+                <img src="media/studio_retratera.webp" alt="Retratera de acrílico con base de madera luminosa LED" loading="lazy" />
+              </div>
+              <div class="work-card__foot">
+                <h3>Retrateras Luminosas</h3>
+                <p>Acrílico personalizado con base de madera LED, placas de vidrio, retrateras imantadas, llaveros y covers.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 3: REELS EN ACCIÓN (Kolibrie Night Theme!)
+         ===================================================== -->
+    <section class="reels-section" id="reels" data-theme="dark">
+      <div class="container">
+        <div class="reels-header">
+          <div>
+            <p class="eyebrow eyebrow--light">En vivo desde nuestro taller</p>
+            <h2 class="section-title section-title--light">
+              REELS <em class="serif-alt">en</em> ACCIÓN
+            </h2>
+          </div>
+          <p class="body-copy body-copy--light reels-intro">
+            Mira nuestros trabajos reales tal como salen del taller. Toca cualquier video para reproducirlo con sonido.
+          </p>
+        </div>
+
+        <div class="reels-grid" id="reelsGrid">
+          <!-- Reel 1 -->
+          <article class="reel-card">
+            <div class="reel-frame">
+              <video
+                class="reel-video"
+                playsinline
+                loop
+                preload="metadata"
+                poster="media/reels/reel_retratera.jpg"
+              >
+                <source src="media/reels/reel_retratera.mp4" type="video/mp4" />
+              </video>
+              <span class="reel-source">Facebook Reel</span>
+              <button class="reel-play-btn" aria-label="Reproducir reel de Retratera Luminosa">
+                <svg class="icon-play" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+              </button>
+              <div class="reel-caption">
+                <span class="reel-cat">Acrílico LED</span>
+                <h3>Retrateras con base de madera luminosa</h3>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reel 2 -->
+          <article class="reel-card">
+            <div class="reel-frame">
+              <video
+                class="reel-video"
+                playsinline
+                loop
+                preload="metadata"
+                poster="media/reels/reel_termos.jpg"
+              >
+                <source src="media/reels/reel_termos.mp4" type="video/mp4" />
+              </video>
+              <span class="reel-source">Facebook Reel</span>
+              <button class="reel-play-btn" aria-label="Reproducir reel de Termos Personalizados">
+                <svg class="icon-play" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+              </button>
+              <div class="reel-caption">
+                <span class="reel-cat">Sublimación</span>
+                <h3>Termos personalizados a tu estilo</h3>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reel 3 -->
+          <article class="reel-card">
+            <div class="reel-frame">
+              <video
+                class="reel-video"
+                playsinline
+                loop
+                preload="metadata"
+                poster="media/reels/reel_sueteres.jpg"
+              >
+                <source src="media/reels/reel_sueteres.mp4" type="video/mp4" />
+              </video>
+              <span class="reel-source">TikTok @crear402</span>
+              <button class="reel-play-btn" aria-label="Reproducir reel de Suéteres Personalizados">
+                <svg class="icon-play" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+              </button>
+              <div class="reel-caption">
+                <span class="reel-cat">Prendas &amp; Bordado</span>
+                <h3>Suéteres personalizados con tu diseño</h3>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reel 4 -->
+          <article class="reel-card">
+            <div class="reel-frame">
+              <video
+                class="reel-video"
+                playsinline
+                loop
+                preload="metadata"
+                poster="media/reels/reel_proceso.jpg"
+              >
+                <source src="media/reels/reel_proceso.mp4" type="video/mp4" />
+              </video>
+              <span class="reel-source">TikTok @crear402</span>
+              <button class="reel-play-btn" aria-label="Reproducir reel de Proceso en Taller">
+                <svg class="icon-play" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+              </button>
+              <div class="reel-caption">
+                <span class="reel-cat">Detrás de Escena</span>
+                <h3>Proceso de estampado en nuestro taller</h3>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reel 5 -->
+          <article class="reel-card">
+            <div class="reel-frame">
+              <video
+                class="reel-video"
+                playsinline
+                loop
+                preload="metadata"
+                poster="media/reels/reel_tazas.jpg"
+              >
+                <source src="media/reels/reel_tazas.mp4" type="video/mp4" />
+              </video>
+              <span class="reel-source">Facebook Reel</span>
+              <button class="reel-play-btn" aria-label="Reproducir reel de Tazas Personalizadas">
+                <svg class="icon-play" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+              </button>
+              <div class="reel-caption">
+                <span class="reel-cat">Tazas</span>
+                <h3>Tazas blancas personalizadas para regalar</h3>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reel 6 -->
+          <article class="reel-card">
+            <div class="reel-frame">
+              <video
+                class="reel-video"
+                playsinline
+                loop
+                preload="metadata"
+                poster="media/reels/reel_placas.jpg"
+              >
+                <source src="media/reels/reel_placas.mp4" type="video/mp4" />
+              </video>
+              <span class="reel-source">TikTok @crear402</span>
+              <button class="reel-play-btn" aria-label="Reproducir reel de Placas de Vidrio">
+                <svg class="icon-play" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+              </button>
+              <div class="reel-caption">
+                <span class="reel-cat">Recuerdos</span>
+                <h3>Placas de vidrio y reconocimientos</h3>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="reels-mobile-hint">← Desliza para ver más reels →</p>
+
+        <div class="reels-footer-links">
+          <a href="https://www.tiktok.com/@crear402" target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill--outline-light">
+            Ver +110 videos en TikTok @crear402
+          </a>
+          <a href="https://www.facebook.com/desingcrear" target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill--outline-light">
+            Seguir en Facebook
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 4: PORTAFOLIO VISUAL (Filterable + Lightbox)
+         ===================================================== -->
+    <section class="portfolio-section" id="portafolio">
+      <div class="container">
+        <div class="portfolio-header">
+          <div>
+            <p class="eyebrow">Galería seleccionada</p>
+            <h2 class="section-title">
+              TRABAJOS <em class="serif-alt">que</em> ENAMORAN
+            </h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filtrar portafolio por categoría">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button class="filter-btn" data-filter="toppers" role="tab" aria-selected="false">Toppers</button>
+            <button class="filter-btn" data-filter="bordados" role="tab" aria-selected="false">Bordados</button>
+            <button class="filter-btn" data-filter="camisetas" role="tab" aria-selected="false">Camisetas</button>
+            <button class="filter-btn" data-filter="termos" role="tab" aria-selected="false">Termos y Tazas</button>
+            <button class="filter-btn" data-filter="regalos" role="tab" aria-selected="false">Retrateras y Regalos</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Studio 1: Toppers -->
+          <figure class="port-item port-item--wide" data-cat="toppers" data-lightbox-src="media/studio_toppers.webp" data-lightbox-title="Toppers 3D para Pasteles" data-lightbox-desc="Diseñados capa por capa con cartulinas finas y detalles metalizados para cualquier temática de cumpleaños.">
+            <img src="media/studio_toppers.webp" alt="Toppers 3D personalizados para pasteles" loading="lazy" />
+            <figcaption><span>Toppers</span><strong>Toppers 3D para Pasteles</strong></figcaption>
+          </figure>
+
+          <!-- Studio 2: Bordado -->
+          <figure class="port-item" data-cat="bordados" data-lightbox-src="media/studio_bordado.webp" data-lightbox-title="Bordado Profesional en Prendas" data-lightbox-desc="Suéteres, gorras, polos y uniformes con bordado de alta precisión y acabado profesional.">
+            <img src="media/studio_bordado.webp" alt="Bordado en suéteres, gorras y camisas" loading="lazy" />
+            <figcaption><span>Bordados</span><strong>Suéteres, Gorras y Polos</strong></figcaption>
+          </figure>
+
+          <!-- Real 19: Hoodie -->
+          <figure class="port-item" data-cat="bordados" data-lightbox-src="media/real/real_19.jpg" data-lightbox-title="Suéter Personalizado Real" data-lightbox-desc="Trabajo real entregado en CREAR: suéter blanco personalizado con acabado limpio.">
+            <img src="media/real/real_19.jpg" alt="Suéter blanco personalizado CREAR" loading="lazy" />
+            <figcaption><span>Bordados y Prendas</span><strong>Suéter Personalizado</strong></figcaption>
+          </figure>
+
+          <!-- Studio 3: Camisetas -->
+          <figure class="port-item" data-cat="camisetas" data-lightbox-src="media/studio_camisetas.webp" data-lightbox-title="Camisetas Familiares de Cumpleaños" data-lightbox-desc="Sets personalizados para toda la familia en cumpleaños y celebraciones especiales.">
+            <img src="media/studio_camisetas.webp" alt="Camisetas personalizadas para cumpleaños familiar" loading="lazy" />
+            <figcaption><span>Camisetas</span><strong>Sets de Cumpleaños Familiar</strong></figcaption>
+          </figure>
+
+          <!-- Real 15: Camisetas familiares -->
+          <figure class="port-item" data-cat="camisetas" data-lightbox-src="media/real/real_15.jpg" data-lightbox-title="Camisetas Estampadas a Juego" data-lightbox-desc="Camisetas estampadas personalizadas para mamá e hija con temática floral.">
+            <img src="media/real/real_15.jpg" alt="Camisetas estampadas mamá e hija" loading="lazy" />
+            <figcaption><span>Camisetas</span><strong>Estampado Temático Familiar</strong></figcaption>
+          </figure>
+
+          <!-- Real 20: Camisetas negras -->
+          <figure class="port-item" data-cat="camisetas" data-lightbox-src="media/real/real_20.jpg" data-lightbox-title="Camisetas Gráficas en Algodón" data-lightbox-desc="Estampado vibrante en prendas oscuras con excelente definición y durabilidad.">
+            <img src="media/real/real_20.jpg" alt="Camisetas negras estampadas CREAR" loading="lazy" />
+            <figcaption><span>Camisetas</span><strong>Estampado en Prenda Oscura</strong></figcaption>
+          </figure>
+
+          <!-- Studio 4: Termos -->
+          <figure class="port-item" data-cat="termos" data-lightbox-src="media/studio_termos.webp" data-lightbox-title="Termos Térmicos Personalizados" data-lightbox-desc="Termos de acero inoxidable con asa, sublimados con tu jugador, equipo o diseño favorito.">
+            <img src="media/studio_termos.webp" alt="Termos térmicos personalizados" loading="lazy" />
+            <figcaption><span>Termos</span><strong>Termos Térmicos con Asa</strong></figcaption>
+          </figure>
+
+          <!-- Real 03: Termo Brasil -->
+          <figure class="port-item" data-cat="termos" data-lightbox-src="media/real/real_03.jpg" data-lightbox-title="Termo Personalizado de Fútbol" data-lightbox-desc="Personalizamos termos con tu equipo, jugador preferido, nombre o escudo.">
+            <img src="media/real/real_03.jpg" alt="Termo personalizado de fútbol" loading="lazy" />
+            <figcaption><span>Termos</span><strong>Edición Fútbol Personalizada</strong></figcaption>
+          </figure>
+
+          <!-- Real 05: Tazas Día del Maestro -->
+          <figure class="port-item" data-cat="termos" data-lightbox-src="media/real/real_05.jpg" data-lightbox-title="Tazas Sublimadas para Eventos" data-lightbox-desc="Pedidos individuales o por volumen para escuelas, empresas, bodas y celebraciones.">
+            <img src="media/real/real_05.jpg" alt="Tazas blancas sublimadas personalizadas" loading="lazy" />
+            <figcaption><span>Tazas</span><strong>Tazas Sublimadas por Pedido</strong></figcaption>
+          </figure>
+
+          <!-- Studio 5: Retratera LED -->
+          <figure class="port-item port-item--wide" data-cat="regalos" data-lightbox-src="media/studio_retratera.webp" data-lightbox-title="Retratera de Acrílico con Base LED" data-lightbox-desc="Acrílico de alta transparencia sobre base de madera con luz cálida y blanca gradual.">
+            <img src="media/studio_retratera.webp" alt="Retratera circular de acrílico con base de madera LED" loading="lazy" />
+            <figcaption><span>Retrateras LED</span><strong>Acrílico con Base de Madera Luminosa</strong></figcaption>
+          </figure>
+
+          <!-- Real 01: Retratera corazón -->
+          <figure class="port-item" data-cat="regalos" data-lightbox-src="media/real/real_01.jpg" data-lightbox-title="Retratera Corazón Luminosa" data-lightbox-desc="Diseño en forma de corazón con iluminación cálida para regalar en fechas especiales.">
+            <img src="media/real/real_01.jpg" alt="Retratera LED en forma de corazón" loading="lazy" />
+            <figcaption><span>Retrateras LED</span><strong>Diseño Corazón Luminoso</strong></figcaption>
+          </figure>
+
+          <!-- Real 14: Retrateras madera imantada -->
+          <figure class="port-item" data-cat="regalos" data-lightbox-src="media/real/real_14.jpg" data-lightbox-title="Retrateras de Madera Imantada" data-lightbox-desc="Reconocimientos y recuerdos enmarcados en madera imantada con acabado cálido.">
+            <img src="media/real/real_14.jpg" alt="Retrateras personalizadas de madera imantada" loading="lazy" />
+            <figcaption><span>Regalos</span><strong>Retrateras de Madera Imantada</strong></figcaption>
+          </figure>
+
+          <!-- Real 13: Llavero metálico -->
+          <figure class="port-item" data-cat="regalos" data-lightbox-src="media/real/real_13.jpg" data-lightbox-title="Llaveros Metálicos Personalizados" data-lightbox-desc="Detalles con versículos, fechas, iniciales o fotografías para llevar siempre contigo.">
+            <img src="media/real/real_13.jpg" alt="Llavero metálico personalizado con dedicatoria" loading="lazy" />
+            <figcaption><span>Regalos</span><strong>Llaveros con Dedicatoria</strong></figcaption>
+          </figure>
+
+          <!-- Real 17: Cover celular -->
+          <figure class="port-item" data-cat="regalos" data-lightbox-src="media/real/real_17.jpg" data-lightbox-title="Covers Personalizados para Celular" data-lightbox-desc="Collages fotográficos, nombres y colores adaptados al modelo exacto de tu teléfono.">
+            <img src="media/real/real_17.jpg" alt="Cover personalizado con collage de fotos" loading="lazy" />
+            <figcaption><span>Regalos</span><strong>Covers para Celular</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 5: PROCESO EN 3 PASOS + CONTACTO DIRECTO
+         ===================================================== -->
+    <section class="process-section" id="proceso">
+      <div class="container">
+        <div class="process-header">
+          <p class="eyebrow">Simple, rápido y directo</p>
+          <h2 class="section-title">
+            TÚ LO <em class="serif-alt">imaginas</em>,<br />
+            NOSOTROS LO <em class="serif-alt">creamos</em>
+          </h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Cuéntanos tu idea</h3>
+            <p>Escríbenos por WhatsApp, Facebook o TikTok con tu temática, foto, prenda o fecha del evento.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Diseñamos tu muestra</h3>
+            <p>Preparamos la propuesta visual personalizada para que revises colores, nombres y cada detalle.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Lo hacemos realidad</h3>
+            <p>Producimos tu topper, bordado, camiseta o regalo en nuestro taller y coordinamos tu entrega.</p>
+          </article>
+        </div>
+
+        <!-- Big Warm CTA Block -->
+        <div class="cta-banner" id="contacto">
+          <div class="cta-banner__content">
+            <span class="cta-sticker">¡Agenda tu pedido!</span>
+            <h2>¿Listo para crear algo inolvidable?</h2>
+            <p>
+              Atendemos pedidos personalizados para cumpleaños, celebraciones familiares, escuelas, empresas y regalos especiales desde <strong>Waslala, Nicaragua</strong>.
+            </p>
+            <div class="cta-buttons">
+              <a
+                href="https://wa.me/50581018204?text=Hola%20CREAR%2C%20vi%20su%20portafolio%20web%20y%20quiero%20cotizar%20un%20pedido."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pill btn-pill--ink"
+              >
+                WhatsApp · +505 8101 8204
+              </a>
+              <a
+                href="https://m.me/desingcrear"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pill btn-pill--cream"
+              >
+                Mensaje por Messenger
+              </a>
+            </div>
+          </div>
+
+          <div class="cta-banner__info">
+            <div class="contact-card">
+              <div class="contact-row">
+                <span class="contact-label">Teléfono / WhatsApp</span>
+                <a href="tel:+50581018204">+505 8101 8204</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Redes Oficiales</span>
+                <div class="contact-links">
+                  <a href="https://www.facebook.com/desingcrear" target="_blank" rel="noopener noreferrer">Facebook /desingcrear</a>
+                  <a href="https://www.tiktok.com/@crear402" target="_blank" rel="noopener noreferrer">TikTok @crear402</a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Correo</span>
+                <a href="mailto:desingcrear03@gmail.com">desingcrear03@gmail.com</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Ubicación</span>
+                <span>Waslala, Nicaragua</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="media/crear-logo.webp" alt="Logo CREAR" width="48" height="48" />
+        <div>
+          <strong class="footer-wordmark">Crear</strong>
+          <p>Estudio de Arte, Diseño y Sublimación · Waslala, Nicaragua</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.facebook.com/desingcrear" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.tiktok.com/@crear402" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://wa.me/50581018204" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:desingcrear03@gmail.com">Correo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Vista ampliada del producto">
+    <div class="lightbox__backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox__dialog">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar vista ampliada">✕</button>
+      <div class="lightbox__media">
+        <img src="media/studio_toppers.webp" alt="Vista ampliada" id="lightboxImg" />
+      </div>
+      <div class="lightbox__info">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+        <a
+          id="lightboxWa"
+          href="https://wa.me/50581018204"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-pill btn-pill--tomato"
+        >
+          Cotizar algo así por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Quick Action -->
+  <a
+    href="https://wa.me/50581018204?text=Hola%20CREAR%2C%20me%20gustar%C3%ADa%20cotizar%20un%20dise%C3%B1o%20personalizado."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-fab"
+    aria-label="Escribir a CREAR por WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.1 29l6.78-1.78a12.75 12.75 0 0 0 6.13 1.56h.01c7.06 0 12.8-5.73 12.8-12.8 0-3.42-1.33-6.64-3.75-9.05A12.7 12.7 0 0 0 16.01 3.2zm0 23.42h-.01a10.6 10.6 0 0 1-5.41-1.48l-.39-.23-4.02 1.05 1.07-3.92-.25-.4a10.6 10.6 0 0 1-1.63-5.64c0-5.86 4.77-10.63 10.64-10.63 2.84 0 5.51 1.11 7.51 3.12a10.56 10.56 0 0 1 3.11 7.51c0 5.87-4.77 10.62-10.62 10.62zm5.83-7.96c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.99-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.47.21 2.02.13.62-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>
+  </a>
+
+  <!-- Kolibrie Motion Stack (GSAP + ScrollTrigger + Lenis) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
